@@ -1,0 +1,132 @@
+rq,variable,role,reason
+RQ1,log_comp,target,"ln of pay in USD, outliers removed (05, 07)"
+RQ1,comp_usd,alternative target,"for robustness checks (PPP, Box-Cox, raw scale)"
+RQ1,comp_ppp,alternative target,"for robustness checks (PPP, Box-Cox, raw scale)"
+RQ1,log_comp_ppp,alternative target,"for robustness checks (PPP, Box-Cox, raw scale)"
+RQ1,boxcox_comp,alternative target,"for robustness checks (PPP, Box-Cox, raw scale)"
+RQ1,WorkExp,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,workexp_c,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,workexp_c_sq,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,exp_group,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,ed_level,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,EdLevel,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,dev_group,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,log10_orgsize,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,OrgSize,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,remote3,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,ICorPM,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,industry_group,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,Employment,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,log_gdp_pc_ppp,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,region,explanatory,named in RQ1; prepared in 07 (codes/groups and original categories kept)
+RQ1,WorkExp_imputed,flag,"marks imputed values (06), for sensitivity analyses"
+RQ1,Age_imputed,flag,"marks imputed values (06), for sensitivity analyses"
+RQ1,Industry_imputed,flag,"marks imputed values (06), for sensitivity analyses"
+RQ1,RemoteWork_imputed,flag,"marks imputed values (06), for sensitivity analyses"
+RQ1,EdLevel_imputed,flag,"marks imputed values (06), for sensitivity analyses"
+RQ1,YearsCode_imputed,flag,"marks imputed values (06), for sensitivity analyses"
+RQ1,OrgSize_imputed,flag,"marks imputed values (06), for sensitivity analyses"
+RQ1,ICorPM_imputed,flag,"marks imputed values (06), for sensitivity analyses"
+RQ1,DevType_imputed,flag,"marks imputed values (06), for sensitivity analyses"
+RQ1,YearsCode,dropped,redundant with WorkExp (rho >= 0.7); WorkExp measures professional experience
+RQ1,age_mid,dropped,redundant with WorkExp (rho >= 0.7)
+RQ1,gdp_pc_usd,dropped,redundant with log_gdp_pc_ppp (rho ~ 1)
+RQ1,income_level,dropped,redundant with log_gdp_pc_ppp; coarser
+RQ1,internet_users_pct,dropped,redundant with log_gdp_pc_ppp
+RQ2,log_pay_to_gdp,target,"ln(pay / GDP per capita), the 'developer premium' (07)"
+RQ2,pay_to_gdp,alternative target,ratio on raw scale; pay in PPP dollars
+RQ2,log_comp_ppp,alternative target,ratio on raw scale; pay in PPP dollars
+RQ2,income_group,explanatory,country income level and labour market; individual controls that differ between countries
+RQ2,income_level,explanatory,country income level and labour market; individual controls that differ between countries
+RQ2,unemployment_pct,explanatory,country income level and labour market; individual controls that differ between countries
+RQ2,region,explanatory,country income level and labour market; individual controls that differ between countries
+RQ2,WorkExp,explanatory,country income level and labour market; individual controls that differ between countries
+RQ2,workexp_c,explanatory,country income level and labour market; individual controls that differ between countries
+RQ2,workexp_c_sq,explanatory,country income level and labour market; individual controls that differ between countries
+RQ2,remote3,explanatory,country income level and labour market; individual controls that differ between countries
+RQ2,Employment,explanatory,country income level and labour market; individual controls that differ between countries
+RQ2,dev_group,explanatory,country income level and labour market; individual controls that differ between countries
+RQ2,gdp_pc_usd,descriptive only,kept for description; not an explanatory variable (part of the target)
+RQ2,gdp_pc_ppp,descriptive only,kept for description; not an explanatory variable (part of the target)
+RQ2,wb_year_gdp,descriptive only,kept for description; not an explanatory variable (part of the target)
+RQ2,population,descriptive only,kept for description; not an explanatory variable (part of the target)
+RQ2,internet_users_pct,dropped,redundant with income level (rho >= 0.7)
+RQ3,ai_use,target,"AI use, attitude and perceived threat (codes from 07 and original answers)"
+RQ3,AISelect,target,"AI use, attitude and perceived threat (codes from 07 and original answers)"
+RQ3,ai_sentiment,target,"AI use, attitude and perceived threat (codes from 07 and original answers)"
+RQ3,AISent,target,"AI use, attitude and perceived threat (codes from 07 and original answers)"
+RQ3,AIThreat,target,"AI use, attitude and perceived threat (codes from 07 and original answers)"
+RQ3,ai_threat_yes,target,"AI use, attitude and perceived threat (codes from 07 and original answers)"
+RQ3,ai_trust,alternative target,trust in AI accuracy
+RQ3,Age,explanatory,named in RQ3; apply to all respondents
+RQ3,age_mid,explanatory,named in RQ3; apply to all respondents
+RQ3,ed_level,explanatory,named in RQ3; apply to all respondents
+RQ3,MainBranch,explanatory,named in RQ3; apply to all respondents
+RQ3,Employment,explanatory,named in RQ3; apply to all respondents
+RQ3,dev_group,explanatory,named in RQ3; apply to all respondents
+RQ3,income_group,explanatory,named in RQ3; apply to all respondents
+RQ3,income_level,explanatory,named in RQ3; apply to all respondents
+RQ3,region,explanatory,named in RQ3; apply to all respondents
+RQ3,n_languages,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_javascript,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_html_css,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_sql,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_python,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_bash_shell,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_typescript,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_java,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_csharp,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_cplusplus,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_powershell,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_c,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_php,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_go,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_rust,explanatory,named in RQ3; apply to all respondents
+RQ3,lang_kotlin,explanatory,named in RQ3; apply to all respondents
+RQ3,WorkExp,dropped,redundant with age (rho >= 0.7); age is defined for students and non-employed too
+RQ3,YearsCode,dropped,redundant with age (rho >= 0.7)
+RQ3,log10_orgsize,dropped,asked only of people with a job: ~20% missing (structural)
+RQ3,remote3,dropped,asked only of people with a job: ~20% missing (structural)
+RQ3,log_gdp_pc_ppp,dropped,redundant with income level (rho >= 0.7)
+RQ3,internet_users_pct,dropped,redundant with income level (rho >= 0.7)
+RQ4,JobSat,target,job satisfaction 0-10 and its 3 groups (07)
+RQ4,jobsat_group,target,job satisfaction 0-10 and its 3 groups (07)
+RQ4,remote3,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,RemoteWork,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,log_comp,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,log10_orgsize,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,OrgSize,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,ICorPM,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,industry_group,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,WorkExp,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,exp_group,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,dev_group,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,ai_use,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,pay_top3_factor,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,income_level,explanatory,"named in RQ4 (log_comp: missing for ~1/4, see check)"
+RQ4,jsp_control_over_the_level,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_autonomy_and_trust_to,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_you_like_your_manager,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_collaboration_and_support_from,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_expert_mentors,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_opportunities_to_mentor_and,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_developing_specialized_expertise,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_solving_real_world_problems,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_job_stability_and_career,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_innovation_through_solving_challenging,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_working_with_new_technologies,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_competitive_pay_and_benefits,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_recognition_from_peers_for,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_recognition_from_leadership_for,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,jsp_other_please_specify,moderator / description,rank of each job-satisfaction factor (what matters to the respondent)
+RQ4,WorkExp_imputed,flag,marks imputed values (06)
+RQ4,Age_imputed,flag,marks imputed values (06)
+RQ4,Industry_imputed,flag,marks imputed values (06)
+RQ4,RemoteWork_imputed,flag,marks imputed values (06)
+RQ4,EdLevel_imputed,flag,marks imputed values (06)
+RQ4,YearsCode_imputed,flag,marks imputed values (06)
+RQ4,OrgSize_imputed,flag,marks imputed values (06)
+RQ4,ICorPM_imputed,flag,marks imputed values (06)
+RQ4,DevType_imputed,flag,marks imputed values (06)
+RQ4,age_mid,dropped,redundant with WorkExp (rho >= 0.7)
+RQ4,ai_sentiment,dropped,AI use is the variable named in RQ4; attitude is an RQ3 target

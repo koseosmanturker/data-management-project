@@ -27,7 +27,7 @@ remote work and the income level of the country?*
 
 | | |
 |---|---|
-| **Target variable** | new variable `comp_to_gdp_pc` = `ConvertedCompYearly` / GDP per capita (USD); alternative: pay in PPP terms |
+| **Target variable** | new variable `pay_to_gdp` = pay / GDP per capita (USD), used as `log_pay_to_gdp`; alternative: pay in PPP terms |
 | **Explanatory variables** | `income_group`, `gdp_pc_ppp`, `unemployment_pct` (World Bank); `WorkExp`, `RemoteWork`, `Employment` (survey) |
 | **Records** | as RQ1, only countries with World Bank data; countries with very few respondents may be grouped or excluded |
 | **Preparation needed** | integration of the two sources via country codes (`data/processed/country_mapping.csv`), choice of reference year, PPP conversion of salaries, check of the survey's own currency conversion against official exchange rates |
@@ -55,6 +55,19 @@ experience, age, job role and the country's level of development?*
 | **Records** | employed respondents (46% of `JobSat` is missing, mostly because the question was asked only of people in a developer job) |
 | **Preparation needed** | analysis of whether `JobSat` is missing because of the survey's routing or for other reasons, imputation where appropriate, recoding of `RemoteWork` (5 categories → remote / hybrid / in-person) |
 | **Social/economic relevance** | quality of work, remote work after the pandemic |
+
+---
+
+## Final selection (notebook 08)
+| | Records | Target | File |
+|---|---|---|---|
+| RQ1 | 17,027 professional developers (employed / self-employed) with valid pay, country with World Bank data | `log_comp` | `data/processed/rq1_pay.csv` |
+| RQ2 | 16,436: RQ1 records in 58 countries with ≥ 30 respondents (no low-income country reaches this size) | `log_pay_to_gdp` | `data/processed/rq2_premium.csv` |
+| RQ3 | 33,651 respondents who answered the AI use question | `ai_use`, `ai_sentiment`, `AIThreat` | `data/processed/rq3_ai.csv` |
+| RQ4 | 21,818 professional developers who answered `JobSat` (only they were asked) | `JobSat` | `data/processed/rq4_jobsat.csv` |
+
+Careless respondents (75) and respondents claiming North Korea (10) are excluded everywhere.
+Details and reasons: `scripts/08_selection.ipynb`, `data/processed/record_selection.csv`, `data/processed/variable_selection.csv`.
 
 ---
 

@@ -1,0 +1,19 @@
+rq,step,n_left,removed
+RQ1,all respondents,49191,0
+RQ1,"employed or self-employed, job questions shown, no dropout (analysis frame, 06)",26999,22192
+RQ1,professional developer (MainBranch),22843,4156
+RQ1,"pay reported and not an outlier (comp_usd, 05)",17128,5715
+RQ1,"not careless, not North Korea",17124,4
+RQ1,country with World Bank data,17027,97
+RQ2,all respondents,49191,0
+RQ2,RQ1 records (see section 3),17027,32164
+RQ2,country with at least 30 RQ1 respondents,16436,591
+RQ3,all respondents,49191,0
+RQ3,reached the end part of the survey (no dropout),35437,13754
+RQ3,answered the AI use question (AISelect),33720,1717
+RQ3,"not careless, not North Korea",33651,69
+RQ4,all respondents,49191,0
+RQ4,"employed or self-employed, job questions shown, no dropout (analysis frame, 06)",26999,22192
+RQ4,professional developer (only they were asked JobSat),22843,4156
+RQ4,JobSat answered,21830,1013
+RQ4,"not careless, not North Korea",21818,12

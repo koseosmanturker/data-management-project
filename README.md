@@ -13,7 +13,7 @@ Data preparation based on the **Stack Overflow Annual Developer Survey 2025**.
 | 5. Variable transformation (incl. new variables) | ✅ done | `07_transformation` |
 | 6. Outlier analysis | ✅ done | `05_outliers` |
 | 7. Missing data analysis (patterns, imputation) | ✅ done | `06_missing_data` |
-| 8. Selection of variables and records | ⏳ to do | `08_selection` |
+| 8. Selection of variables and records | ✅ done | `08_selection` |
 | Report | ⏳ to do | `reports/` |
 | Presentation (max. 15 min) | ⏳ to do | `reports/` |
 
@@ -39,6 +39,12 @@ data/processed/    cleaned / transformed data
   data_dictionary.csv   description of every new variable
   scaling_parameters.csv  means and SDs used for the z-scores
   category_orders.json  order of the labelled categories (used by scripts/helpers.py)
+  rq1_pay.csv           analysis file RQ1: 17,027 professional developers with valid pay
+  rq2_premium.csv       analysis file RQ2: 16,436 respondents in 58 countries with >= 30 respondents
+  rq3_ai.csv            analysis file RQ3: 33,651 respondents who answered the AI questions
+  rq4_jobsat.csv        analysis file RQ4: 21,818 professional developers who answered JobSat
+  record_selection.csv  every record filter per research question and the respondents left after it
+  variable_selection.csv  role of every selected / dropped variable and the reason
 scripts/           Jupyter notebooks (Python), run in numbered order
 reports/research_questions.md   research questions
 reports/figures/   plots saved by the notebooks
@@ -63,6 +69,7 @@ reports/figures/   plots saved by the notebooks
 | `scripts/05_outliers.ipynb` | outlier analysis: global vs country-relative methods for pay, unit-error check, experience by age, careless answers, sensitivity analysis |
 | `scripts/06_missing_data.ipynb` | missing data: sources (dropout, routing, ...), patterns, MCAR/MAR tests, logical imputation, comparison of 4 imputation methods, final imputation |
 | `scripts/07_transformation.ipynb` | transformations: log / Box-Cox, PPP, pay/GDP, experience squared and groups, ordinal codes, grouping, dummies, z-scores |
+| `scripts/08_selection.ipynb` | selection of records (step-by-step flow) and variables (relevance, missing values, variation, redundancy) for each research question; one analysis file per question |
 | `scripts/helpers.py` | `load_clean()`: loads a processed file with the category order restored; `show_rows()` and `before_after()` for the inspection cells |
 
 ### How to read the notebooks: Look → Change → Check
