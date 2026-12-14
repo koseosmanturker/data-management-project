@@ -1,6 +1,24 @@
 # Data Management – Term Project
 Data preparation based on the **Stack Overflow Annual Developer Survey 2025**.
 
+## Progress: project requirements
+
+| Requirement (project instructions) | Status | Where |
+|---|---|---|
+| Research questions | ✅ done | `reports/research_questions.md` |
+| 1. Independent data acquisition | ✅ done | `01_first_look` (survey), `02_world_bank_data` (World Bank) |
+| 2. Data quality assessment (source, usefulness, generalisability) | ✅ done | `03_quality_and_cleaning`, Part 1 |
+| 3. Data cleaning and preprocessing (incl. integration) | ✅ done | `03_quality_and_cleaning`, Parts 2–3 |
+| 4. Exploratory data analysis | ✅ done | `04_eda` |
+| 5. Variable transformation (incl. new variables) | ⏳ to do | `07_transformation` |
+| 6. Outlier analysis | ⏳ to do | `05_outliers` |
+| 7. Missing data analysis (patterns, imputation) | ⏳ to do | `06_missing_data` |
+| 8. Selection of variables and records | ⏳ to do | `08_selection` |
+| Report | ⏳ to do | `reports/` |
+| Presentation (max. 15 min) | ⏳ to do | `reports/` |
+
+Every notebook starts with a table of the requirements it covers and a short summary of what was done.
+
 ## Folder structure
 ```
 data/raw/          original data, never modified
