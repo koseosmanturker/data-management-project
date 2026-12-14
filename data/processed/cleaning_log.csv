@@ -1,0 +1,12 @@
+step,column,n_values_changed,note
+text tidying,EdLevel,32867,tabs / double spaces / curly apostrophes removed
+text tidying,OrgSize,932,tabs / double spaces / curly apostrophes removed
+text tidying,Currency,8766,tabs / double spaces / curly apostrophes removed
+non-answer to NaN,Age,378,['Prefer not to say'] set to missing
+non-answer to NaN,Employment,518,['I prefer not to say'] set to missing
+non-answer to NaN,OrgSize,932,"[""I don't know""] set to missing"
+non-answer to NaN,EdLevel,701,['Other (please specify):'] set to missing
+impossible value to NaN,WorkExp,125,WorkExp > upper age of age group - 14
+impossible value to NaN,YearsCode,84,YearsCode > upper age of age group - 5
+impossible value to NaN,CompTotal,7,amount > 1e12
+implausible country to NaN,Country,10,North Korea

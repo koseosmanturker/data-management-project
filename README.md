@@ -11,6 +11,9 @@ data/raw/          original data, never modified
   worldbank_countries_<date>.csv    World Bank country list: region, income group
 data/processed/    cleaned / transformed data
   country_mapping.csv   survey country name -> ISO3 code (to merge the two sources)
+  survey_clean.csv      cleaned survey + World Bank country data (49,191 rows x 51 columns)
+  cleaning_log.csv      every cleaning change and how many values it affected
+  category_orders.json  order of the labelled categories (used by scripts/helpers.py)
 scripts/           Jupyter notebooks (Python), run in numbered order
 reports/research_questions.md   research questions
 reports/figures/   plots saved by the notebooks
@@ -30,6 +33,8 @@ reports/figures/   plots saved by the notebooks
 |---|---|
 | `scripts/01_first_look.ipynb` | size, data types, missing values, compensation summary, multi-select columns |
 | `scripts/02_world_bank_data.ipynb` | download World Bank indicators, check their missing values, match survey countries to ISO3 codes |
+| `scripts/03_quality_and_cleaning.ipynb` | data quality assessment (source, usefulness, generalisability, currency conversion check), cleaning, merge with World Bank data |
+| `scripts/helpers.py` | `load_clean()`: loads `survey_clean.csv` with the category order restored |
 
 ## Requirements
 Python 3, pandas, numpy, matplotlib, jupyter.
