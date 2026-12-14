@@ -10,7 +10,7 @@ Data preparation based on the **Stack Overflow Annual Developer Survey 2025**.
 | 2. Data quality assessment (source, usefulness, generalisability) | ✅ done | `03_quality_and_cleaning`, Part 1 |
 | 3. Data cleaning and preprocessing (incl. integration) | ✅ done | `03_quality_and_cleaning`, Parts 2–3 |
 | 4. Exploratory data analysis | ✅ done | `04_eda` |
-| 5. Variable transformation (incl. new variables) | ⏳ to do | `07_transformation` |
+| 5. Variable transformation (incl. new variables) | ✅ done | `07_transformation` |
 | 6. Outlier analysis | ✅ done | `05_outliers` |
 | 7. Missing data analysis (patterns, imputation) | ✅ done | `06_missing_data` |
 | 8. Selection of variables and records | ⏳ to do | `08_selection` |
@@ -35,6 +35,9 @@ data/processed/    cleaned / transformed data
   outlier_log.csv       outlier rules, counts and decisions
   survey_imputed.csv    + dropout / routing flags, logical and random-forest imputation (with *_imputed flags)
   imputation_log.csv    imputed variables, methods and counts
+  survey_transformed.csv  + 47 new variables (log pay, PPP pay, pay/GDP, groups, codes, dummies, z-scores)
+  data_dictionary.csv   description of every new variable
+  scaling_parameters.csv  means and SDs used for the z-scores
   category_orders.json  order of the labelled categories (used by scripts/helpers.py)
 scripts/           Jupyter notebooks (Python), run in numbered order
 reports/research_questions.md   research questions
@@ -59,6 +62,7 @@ reports/figures/   plots saved by the notebooks
 | `scripts/04_eda.ipynb` | exploratory data analysis: distributions, relationships for each research question, correlations |
 | `scripts/05_outliers.ipynb` | outlier analysis: global vs country-relative methods for pay, unit-error check, experience by age, careless answers, sensitivity analysis |
 | `scripts/06_missing_data.ipynb` | missing data: sources (dropout, routing, ...), patterns, MCAR/MAR tests, logical imputation, comparison of 4 imputation methods, final imputation |
+| `scripts/07_transformation.ipynb` | transformations: log / Box-Cox, PPP, pay/GDP, experience squared and groups, ordinal codes, grouping, dummies, z-scores |
 | `scripts/helpers.py` | `load_clean()`: loads `survey_clean.csv` with the category order restored |
 
 ## Requirements

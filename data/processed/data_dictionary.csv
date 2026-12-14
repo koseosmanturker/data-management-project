@@ -1,0 +1,48 @@
+variable,description,derived_from,type
+log_comp,natural logarithm of yearly pay in USD (outliers removed),comp_usd,numeric
+boxcox_comp,Box-Cox transform of comp_usd with lambda = 0.313 (estimated on all pay values),comp_usd,numeric
+comp_ppp,yearly pay in international (PPP) dollars,"comp_usd, exchange_rate, ppp_factor",numeric
+log_comp_ppp,natural logarithm of comp_ppp,comp_ppp,numeric
+pay_to_gdp,yearly pay divided by the country's GDP per capita (both USD),"comp_usd, gdp_pc_usd",numeric
+log_pay_to_gdp,natural logarithm of pay_to_gdp,pay_to_gdp,numeric
+workexp_c,WorkExp centred at the mean of the analysis frame (13.3 years),WorkExp,numeric
+workexp_c_sq,square of workexp_c (concave pay-experience curve),WorkExp,numeric
+exp_group,"work experience in 5 groups (years): 0-2, 3-5, 6-10, 11-20, 21+",WorkExp,ordered category
+age_mid,age: midpoint of the age group in years (65+ -> 70),Age,numeric
+log10_orgsize,log10 of the midpoint of the company-size class (number of employees),OrgSize,numeric
+ed_level,education 1 (primary) ... 7 (PhD/professional),EdLevel,ordinal (numeric code)
+ai_use,"AI tool use 0 (no, no plans) ... 4 (daily)",AISelect,ordinal (numeric code)
+ai_trust,trust in AI accuracy 1 (highly distrust) ... 5 (highly trust),AIAcc,ordinal (numeric code)
+ai_sentiment,attitude to AI tools 1 (very unfavorable) ... 5 (very favorable); 'Unsure' = missing,AISent,ordinal (numeric code)
+ai_threat_yes,"1 = sees AI as a threat to the current job, 0 = no or not sure",AIThreat,binary
+dev_group,"job role in 8 groups (see notebook 07, section 4.1)",DevType,category
+industry_group,industry in 6 groups,Industry,category
+remote3,remote work in 3 groups: In-person / Hybrid (incl. own choice) / Remote,RemoteWork,ordered category
+jobsat_group,job satisfaction in 3 groups: 0-4 / 5-6 / 7-10,JobSat,ordered category
+pay_top3_factor,1 = ranks 'competitive pay' among the 3 most important job-satisfaction factors,JobSatPoints_11,binary
+income_level,World Bank income group 1 (low) ... 4 (high),income_group,ordinal (numeric code)
+log_gdp_pc_ppp,"natural logarithm of GDP per capita, PPP",gdp_pc_ppp,numeric
+lang_javascript,1 = has worked with JavaScript,LanguageHaveWorkedWith,binary
+lang_html_css,1 = has worked with HTML/CSS,LanguageHaveWorkedWith,binary
+lang_sql,1 = has worked with SQL,LanguageHaveWorkedWith,binary
+lang_python,1 = has worked with Python,LanguageHaveWorkedWith,binary
+lang_bash_shell,1 = has worked with Bash/Shell (all shells),LanguageHaveWorkedWith,binary
+lang_typescript,1 = has worked with TypeScript,LanguageHaveWorkedWith,binary
+lang_java,1 = has worked with Java,LanguageHaveWorkedWith,binary
+lang_csharp,1 = has worked with C#,LanguageHaveWorkedWith,binary
+lang_cplusplus,1 = has worked with C++,LanguageHaveWorkedWith,binary
+lang_powershell,1 = has worked with PowerShell,LanguageHaveWorkedWith,binary
+lang_c,1 = has worked with C,LanguageHaveWorkedWith,binary
+lang_php,1 = has worked with PHP,LanguageHaveWorkedWith,binary
+lang_go,1 = has worked with Go,LanguageHaveWorkedWith,binary
+lang_rust,1 = has worked with Rust,LanguageHaveWorkedWith,binary
+lang_kotlin,1 = has worked with Kotlin,LanguageHaveWorkedWith,binary
+n_languages,number of programming languages the respondent has worked with,LanguageHaveWorkedWith,numeric
+WorkExp_z,z-score of WorkExp (mean/SD of the analysis frame),WorkExp,numeric
+YearsCode_z,z-score of YearsCode (mean/SD of the analysis frame),YearsCode,numeric
+age_mid_z,z-score of age_mid (mean/SD of the analysis frame),age_mid,numeric
+log10_orgsize_z,z-score of log10_orgsize (mean/SD of the analysis frame),log10_orgsize,numeric
+log_gdp_pc_ppp_z,z-score of log_gdp_pc_ppp (mean/SD of the analysis frame),log_gdp_pc_ppp,numeric
+unemployment_pct_z,z-score of unemployment_pct (mean/SD of the analysis frame),unemployment_pct,numeric
+internet_users_pct_z,z-score of internet_users_pct (mean/SD of the analysis frame),internet_users_pct,numeric
+n_languages_z,z-score of n_languages (mean/SD of the analysis frame),n_languages,numeric

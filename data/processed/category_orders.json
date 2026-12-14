@@ -70,6 +70,23 @@
       "Hobbyist",
       "Former developer",
       "Works with developers"
+    ],
+    "exp_group": [
+      "0-2",
+      "3-5",
+      "6-10",
+      "11-20",
+      "21+"
+    ],
+    "remote3": [
+      "In-person",
+      "Hybrid",
+      "Remote"
+    ],
+    "jobsat_group": [
+      "Dissatisfied (0-4)",
+      "Neutral (5-6)",
+      "Satisfied (7-10)"
     ]
   },
   "ordered": [
@@ -77,6 +94,9 @@
     "EdLevel",
     "OrgSize",
     "AISelect",
-    "AIAcc"
+    "AIAcc",
+    "exp_group",
+    "remote3",
+    "jobsat_group"
   ]
 }
