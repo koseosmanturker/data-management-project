@@ -63,7 +63,16 @@ reports/figures/   plots saved by the notebooks
 | `scripts/05_outliers.ipynb` | outlier analysis: global vs country-relative methods for pay, unit-error check, experience by age, careless answers, sensitivity analysis |
 | `scripts/06_missing_data.ipynb` | missing data: sources (dropout, routing, ...), patterns, MCAR/MAR tests, logical imputation, comparison of 4 imputation methods, final imputation |
 | `scripts/07_transformation.ipynb` | transformations: log / Box-Cox, PPP, pay/GDP, experience squared and groups, ordinal codes, grouping, dummies, z-scores |
-| `scripts/helpers.py` | `load_clean()`: loads `survey_clean.csv` with the category order restored |
+| `scripts/helpers.py` | `load_clean()`: loads a processed file with the category order restored; `show_rows()` and `before_after()` for the inspection cells |
+
+### How to read the notebooks: Look → Change → Check
+Every change to the data is preceded by the evidence that led to it and followed by a check:
+
+- **🔍 Look**: the rows and counts that are affected (e.g. the respondents with a blank `WorkExp`, the question text from the codebook);
+- **✏️ Change**: the change itself, with a short reason;
+- **✅ Check**: the same rows before and after, and a count showing that nothing else changed.
+
+The original columns are never overwritten when a decision could be debated (e.g. `ConvertedCompYearly` is kept next to the treated `comp_usd`).
 
 ## Requirements
 Python 3, pandas, numpy, matplotlib, scipy, scikit-learn, jupyter (see `requirements.txt`).
