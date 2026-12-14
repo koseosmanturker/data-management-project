@@ -12,7 +12,7 @@ Data preparation based on the **Stack Overflow Annual Developer Survey 2025**.
 | 4. Exploratory data analysis | ✅ done | `04_eda` |
 | 5. Variable transformation (incl. new variables) | ⏳ to do | `07_transformation` |
 | 6. Outlier analysis | ✅ done | `05_outliers` |
-| 7. Missing data analysis (patterns, imputation) | ⏳ to do | `06_missing_data` |
+| 7. Missing data analysis (patterns, imputation) | ✅ done | `06_missing_data` |
 | 8. Selection of variables and records | ⏳ to do | `08_selection` |
 | Report | ⏳ to do | `reports/` |
 | Presentation (max. 15 min) | ⏳ to do | `reports/` |
@@ -33,6 +33,8 @@ data/processed/    cleaned / transformed data
   cleaning_log.csv      every cleaning change and how many values it affected
   survey_outliers_treated.csv   survey_clean + outlier flags and treated pay (comp_usd)
   outlier_log.csv       outlier rules, counts and decisions
+  survey_imputed.csv    + dropout / routing flags, logical and random-forest imputation (with *_imputed flags)
+  imputation_log.csv    imputed variables, methods and counts
   category_orders.json  order of the labelled categories (used by scripts/helpers.py)
 scripts/           Jupyter notebooks (Python), run in numbered order
 reports/research_questions.md   research questions
@@ -56,7 +58,8 @@ reports/figures/   plots saved by the notebooks
 | `scripts/03_quality_and_cleaning.ipynb` | data quality assessment (source, usefulness, generalisability, currency conversion check), cleaning, merge with World Bank data |
 | `scripts/04_eda.ipynb` | exploratory data analysis: distributions, relationships for each research question, correlations |
 | `scripts/05_outliers.ipynb` | outlier analysis: global vs country-relative methods for pay, unit-error check, experience by age, careless answers, sensitivity analysis |
+| `scripts/06_missing_data.ipynb` | missing data: sources (dropout, routing, ...), patterns, MCAR/MAR tests, logical imputation, comparison of 4 imputation methods, final imputation |
 | `scripts/helpers.py` | `load_clean()`: loads `survey_clean.csv` with the category order restored |
 
 ## Requirements
-Python 3, pandas, numpy, matplotlib, scipy, jupyter (see `requirements.txt`).
+Python 3, pandas, numpy, matplotlib, scipy, scikit-learn, jupyter (see `requirements.txt`).

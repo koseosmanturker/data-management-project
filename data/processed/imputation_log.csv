@@ -1,0 +1,10 @@
+variable,method,n_imputed,scope
+WorkExp,logical: 0 if blank and YearsCode answered,3227,all respondents
+Age,random forest + random draw,72,"analysis frame (workers, no dropout, job questions shown)"
+Industry,random forest + random draw,168,"analysis frame (workers, no dropout, job questions shown)"
+WorkExp,random forest + random draw,185,"analysis frame (workers, no dropout, job questions shown)"
+RemoteWork,random forest + random draw,308,"analysis frame (workers, no dropout, job questions shown)"
+EdLevel,random forest + random draw,314,"analysis frame (workers, no dropout, job questions shown)"
+YearsCode,random forest + random draw,390,"analysis frame (workers, no dropout, job questions shown)"
+OrgSize,random forest + random draw,640,"analysis frame (workers, no dropout, job questions shown)"
+ICorPM,random forest + random draw,693,"analysis frame (workers, no dropout, job questions shown)"
