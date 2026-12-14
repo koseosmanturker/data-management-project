@@ -34,7 +34,8 @@ reports/figures/   plots saved by the notebooks
 | `scripts/01_first_look.ipynb` | size, data types, missing values, compensation summary, multi-select columns |
 | `scripts/02_world_bank_data.ipynb` | download World Bank indicators, check their missing values, match survey countries to ISO3 codes |
 | `scripts/03_quality_and_cleaning.ipynb` | data quality assessment (source, usefulness, generalisability, currency conversion check), cleaning, merge with World Bank data |
+| `scripts/04_eda.ipynb` | exploratory data analysis: distributions, relationships for each research question, correlations |
 | `scripts/helpers.py` | `load_clean()`: loads `survey_clean.csv` with the category order restored |
 
 ## Requirements
-Python 3, pandas, numpy, matplotlib, jupyter.
+Python 3, pandas, numpy, matplotlib, scipy, jupyter (see `requirements.txt`).
