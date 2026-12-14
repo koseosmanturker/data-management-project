@@ -1,0 +1,4 @@
+# The unzipped raw CSV is 141 MB (over GitHub's 100 MB limit); data/raw/results.zip holds it.
+data/raw/results.csv
+.ipynb_checkpoints/
+__pycache__/

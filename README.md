@@ -1,0 +1,28 @@
+# Data Management – Term Project
+Data preparation based on the **Stack Overflow Annual Developer Survey 2025**.
+
+## Folder structure
+```
+data/raw/          original data, never modified
+  results.zip      survey responses (zip of the original results.csv, 49,191 rows × 172 columns)
+  schema.csv       codebook: variable names, question texts, question types
+  survey.pdf       full questionnaire
+data/processed/    cleaned / transformed data (created by later notebooks)
+scripts/           Jupyter notebooks (Python), run in numbered order
+reports/figures/   plots saved by the notebooks
+```
+
+## Data source
+Stack Overflow Developer Survey 2025, public archive:
+`github.com/StackExchange/Survey`, folder `packages/archive/2025/`.
+
+`results.csv` is 141 MB, above GitHub's 100 MB file limit, so it is stored as
+`results.zip`. pandas reads it directly: `pd.read_csv("data/raw/results.zip", encoding="utf-8-sig")`.
+
+## Notebooks
+| Notebook | Content |
+|---|---|
+| `scripts/01_first_look.ipynb` | size, data types, missing values, compensation summary, multi-select columns |
+
+## Requirements
+Python 3, pandas, numpy, matplotlib, jupyter.
