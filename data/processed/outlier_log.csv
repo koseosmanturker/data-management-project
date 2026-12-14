@@ -1,0 +1,6 @@
+variable,rule,n_flagged,decision
+ConvertedCompYearly -> comp_usd,robust z vs country median (pooled MAD) < -3.5,1243.0,set to missing in comp_usd; flag pay_outlier kept
+ConvertedCompYearly -> comp_usd,robust z vs country median (pooled MAD) > 3.5,105.0,set to missing in comp_usd; flag pay_outlier kept
+"WorkExp, YearsCode",IQR > Q3 + 1.5 IQR,548.0,kept: plausible given the respondent's age (impossible values already removed in 03)
+LanguageHaveWorkedWith,30 or more languages ticked,75.0,set to missing; respondent flagged flag_careless
+World Bank indicators,IQR across countries,,kept: real differences between countries

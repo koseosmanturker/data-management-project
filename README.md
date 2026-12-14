@@ -11,7 +11,7 @@ Data preparation based on the **Stack Overflow Annual Developer Survey 2025**.
 | 3. Data cleaning and preprocessing (incl. integration) | ✅ done | `03_quality_and_cleaning`, Parts 2–3 |
 | 4. Exploratory data analysis | ✅ done | `04_eda` |
 | 5. Variable transformation (incl. new variables) | ⏳ to do | `07_transformation` |
-| 6. Outlier analysis | ⏳ to do | `05_outliers` |
+| 6. Outlier analysis | ✅ done | `05_outliers` |
 | 7. Missing data analysis (patterns, imputation) | ⏳ to do | `06_missing_data` |
 | 8. Selection of variables and records | ⏳ to do | `08_selection` |
 | Report | ⏳ to do | `reports/` |
@@ -31,6 +31,8 @@ data/processed/    cleaned / transformed data
   country_mapping.csv   survey country name -> ISO3 code (to merge the two sources)
   survey_clean.csv      cleaned survey + World Bank country data (49,191 rows x 51 columns)
   cleaning_log.csv      every cleaning change and how many values it affected
+  survey_outliers_treated.csv   survey_clean + outlier flags and treated pay (comp_usd)
+  outlier_log.csv       outlier rules, counts and decisions
   category_orders.json  order of the labelled categories (used by scripts/helpers.py)
 scripts/           Jupyter notebooks (Python), run in numbered order
 reports/research_questions.md   research questions
@@ -53,6 +55,7 @@ reports/figures/   plots saved by the notebooks
 | `scripts/02_world_bank_data.ipynb` | download World Bank indicators, check their missing values, match survey countries to ISO3 codes |
 | `scripts/03_quality_and_cleaning.ipynb` | data quality assessment (source, usefulness, generalisability, currency conversion check), cleaning, merge with World Bank data |
 | `scripts/04_eda.ipynb` | exploratory data analysis: distributions, relationships for each research question, correlations |
+| `scripts/05_outliers.ipynb` | outlier analysis: global vs country-relative methods for pay, unit-error check, experience by age, careless answers, sensitivity analysis |
 | `scripts/helpers.py` | `load_clean()`: loads `survey_clean.csv` with the category order restored |
 
 ## Requirements
